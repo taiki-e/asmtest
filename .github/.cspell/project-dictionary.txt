@@ -6,7 +6,6 @@ demangling
 fsmonitor
 getgid
 getuid
-hexdigit
 insn
 libasm
 mattr
