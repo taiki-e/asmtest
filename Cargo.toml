@@ -1,7 +1,7 @@
 [package]
 name = "asmtest"
 version = "0.1.19" #publish:version
-edition = "2021"
+edition = "2024"
 # NB: Sync with msrv badge in README.md
 rust-version = "1.85" # For toml (dep of cargo-config2)
 license = "Apache-2.0 OR MIT"
